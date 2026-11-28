@@ -25,3 +25,7 @@ Open `index.html` in your browser, or use a local static web server. No installa
 ## Status
 
 Initial version. Future improvements are tracked as individual changes.
+
+## Project Update
+
+DevTrack is now being developed collaboratively.
