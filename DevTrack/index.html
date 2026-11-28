@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>DevTrack | Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="css/style.css"
+    />
+    <script
+      src="js/app.js"
+      defer
+    ></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a
+          class="brand"
+          href="index.html"
+          >Dev<span>Track</span></a
+        >
+        <nav aria-label="Main navigation">
+          <a
+            aria-current="page"
+            href="index.html"
+            >Dashboard</a
+          ><a href="roadmap.html">Roadmap</a><a href="about.html">About</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <p class="eyebrow">YOUR DEVELOPER JOURNEY</p>
+        <h1>Build skills, one step at a time.</h1>
+        <p>
+          Track your learning, complete milestones, and keep moving toward your
+          goals.
+        </p>
+        <a
+          class="button"
+          href="roadmap.html"
+          >Explore roadmap</a
+        >
+      </section>
+      <section aria-labelledby="overview">
+        <h2 id="overview">Your progress</h2>
+        <div class="stats">
+          <article class="panel">
+            <p>Total milestones</p>
+            <strong id="total">6</strong>
+          </article>
+          <article class="panel">
+            <p>Completed</p>
+            <strong id="completed">0</strong>
+          </article>
+          <article class="panel">
+            <p>Progress</p>
+            <strong id="percentage">0%</strong>
+          </article>
+        </div>
+        <progress
+          id="progress"
+          value="0"
+          max="6"
+          aria-label="Learning progress"
+        ></progress>
+      </section>
+      <section aria-labelledby="milestones">
+        <div class="section-heading">
+          <h2 id="milestones">Learning checklist</h2>
+          <button
+            id="reset"
+            class="secondary"
+            type="button"
+          >
+            Reset progress
+          </button>
+        </div>
+        <div
+          id="tasks"
+          class="task-list"
+        ></div>
+        <noscript
+          ><p>Enable JavaScript to use the interactive checklist.</p></noscript
+        >
+      </section>
+    </main>
+    <footer class="wrap footer">DevTrack · Learn by building.</footer>
+  </body>
+</html>
