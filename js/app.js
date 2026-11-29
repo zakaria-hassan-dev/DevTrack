@@ -44,3 +44,4 @@ function renderTasks() {
 }
 document.querySelector('#reset').addEventListener('click', () => { completed.clear(); renderTasks(); });
 renderTasks();
+//# sourceMappingURL=app.js.map
