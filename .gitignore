@@ -1,1 +1,5 @@
 .history/
+*.log
+!vip.log
+node_modules
+ignored-test.txt
